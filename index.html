@@ -58,7 +58,7 @@ footer p{margin:0 0 8px;max-width:42em}
 @media(max-width:900px){.hero{grid-template-columns:1fr;padding:52px 0}.hero svg{max-width:240px;justify-self:start}.steps{grid-template-columns:1fr 1fr}.step:nth-child(3){border-left:none;padding-left:0}.step:nth-child(n+3){border-top:1px solid var(--line);margin-top:18px;padding-top:26px}.find{grid-template-columns:1fr}}
 @media(max-width:560px){.steps{grid-template-columns:1fr}.step,.step+.step{padding-left:0;border-left:none}.step+.step{border-top:1px solid var(--line);margin-top:18px}.nav .btn{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-.uses{margin:0 0 30px;padding-left:22px;color:#E1E4F5}.uses li{margin:6px 0}</style></head>
+.vidframe{position:relative;width:100%;max-width:340px;aspect-ratio:9/16;border-radius:16px;overflow:hidden;border:1px solid #D9DCEB;background:#0E1230}.vidframe iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.vidrow{display:flex;gap:36px;align-items:center;flex-wrap:wrap;margin-top:22px}.vidtext{flex:1 1 280px;max-width:520px}.vidtext h3{margin:0 0 10px}.vidtext p{margin:0 0 14px}.vidlinks{display:flex;gap:18px;flex-wrap:wrap;align-items:center}.uses{margin:0 0 30px;padding-left:22px;color:#E1E4F5}.uses li{margin:6px 0}</style></head>
 <body>
 <header><div class="wrap nav">
 <a class="brand" href="#top" aria-label="Neurothesis home"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M72.12 53.00 L72.12 67.00 L60.00 74.00 L47.88 67.00 L47.88 53.00 L60.00 46.00 Z" fill="#2F9E9A" stroke="#2F9E9A" stroke-width="3.2" stroke-linejoin="round"/><path d="M103.12 53.00 L103.12 67.00 L91.00 74.00 L78.88 67.00 L78.88 53.00 L91.00 46.00 Z" fill="#232A6B" fill-opacity="1" stroke="#232A6B" stroke-opacity="1" stroke-width="3.2" stroke-linejoin="round"/><path d="M87.62 79.85 L87.62 93.85 L75.50 100.85 L63.38 93.85 L63.38 79.85 L75.50 72.85 Z" fill="#232A6B" fill-opacity="0.8" stroke="#232A6B" stroke-opacity="0.8" stroke-width="3.2" stroke-linejoin="round"/><path d="M56.62 79.85 L56.62 93.85 L44.50 100.85 L32.38 93.85 L32.38 79.85 L44.50 72.85 Z" fill="#232A6B" fill-opacity="0.62" stroke="#232A6B" stroke-opacity="0.62" stroke-width="3.2" stroke-linejoin="round"/><path d="M41.12 53.00 L41.12 67.00 L29.00 74.00 L16.88 67.00 L16.88 53.00 L29.00 46.00 Z" fill="#232A6B" fill-opacity="0.46" stroke="#232A6B" stroke-opacity="0.46" stroke-width="3.2" stroke-linejoin="round"/><path d="M56.62 26.15 L56.62 40.15 L44.50 47.15 L32.38 40.15 L32.38 26.15 L44.50 19.15 Z" fill="#232A6B" fill-opacity="0.32" stroke="#232A6B" stroke-opacity="0.32" stroke-width="3.2" stroke-linejoin="round"/><path d="M87.62 26.15 L87.62 40.15 L75.50 47.15 L63.38 40.15 L63.38 26.15 L75.50 19.15 Z" fill="#232A6B" fill-opacity="0.2" stroke="#232A6B" stroke-opacity="0.2" stroke-width="3.2" stroke-linejoin="round"/></svg><span><b>Neurothesis</b><small>SIGNAL TO SUPPORT</small></span></a>
@@ -91,7 +91,7 @@ footer p{margin:0 0 8px;max-width:42em}
 <p class="sub">Everything on Neurothesis lists its sources and the date it was last reviewed.</p>
 <div class="find">
 <div class="card" id="library"><h3>Resource Library</h3><p>Guides and explainers, each labeled by how strong the evidence is: established, emerging, or personal experience.</p><a class="more" href="#library-list">Browse resources</a></div>
-<div class="card" id="videos"><h3>Videos</h3><p>Short stop-motion videos that show how the brain and immune system work.</p><a class="more" href="https://www.youtube.com/@Neurothesisorg" rel="noopener">Watch on YouTube</a></div>
+<div class="card" id="videos-card"><h3>Videos</h3><p>Short stop-motion videos that show how the brain and immune system work.</p><a class="more" href="#videos">Watch videos</a></div>
 <div class="card" id="research"><h3>Research</h3><p>Open projects that test ideas in public, with the code on GitHub. Each states what it shows and what it does not.</p><a class="more" href="#research">See the research</a></div>
 </div></div></section>
 
@@ -101,6 +101,15 @@ footer p{margin:0 0 8px;max-width:42em}
 <div class="find">
 <div class="card"><h3>The blood-brain barrier: your brain's security gate</h3><p>How the brain decides what enters from the blood, what gets blocked, and why it matters for medicine. Includes two diagrams.</p><a class="more" href="blood-brain-barrier.html">Read the guide</a></div>
 <div class="card" style="background:transparent;border-style:dashed"><h3>Coming next</h3><p>Where immune cells come from, the vagus nerve, stress and the immune system, and questions to ask at a neurology appointment.</p></div>
+</div></div></section>
+
+<section id="videos"><div class="wrap">
+<h2>Videos</h2>
+<p class="sub">Short clay stop-motion explainers about the brain and immune system.</p>
+<div class="vidrow">
+<div class="vidframe"><iframe src="https://www.youtube-nocookie.com/embed/a5RpKKBsags" title="Your Brain Has a Security Gate: the blood-brain barrier explained in clay" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<div class="vidtext"><h3>Your brain has a security gate</h3><p>A thin wall of tightly sealed cells protects the brain. Watch what slips through, what gets blocked, and what helps hold the wall together.</p>
+<div class="vidlinks"><a class="btn primary" href="blood-brain-barrier.html">Read the illustrated guide</a><a class="more" href="https://www.youtube.com/@Neurothesisorg" rel="noopener">More on YouTube</a></div></div>
 </div></div></section>
 
 <section class="support" id="support"><div class="wrap">
