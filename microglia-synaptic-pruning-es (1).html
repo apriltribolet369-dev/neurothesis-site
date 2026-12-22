@@ -1,0 +1,162 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La microglía: las células inmunitarias del cerebro y cómo ayudan a podar conexiones | Neurothesis</title>
+<meta name="description" content="Una guía en lenguaje sencillo sobre la microglía: qué es, cómo revisa las sinapsis, cómo ayuda a eliminar conexiones débiles en el cerebro en desarrollo del ratón y qué han encontrado los investigadores sobre la poda excesiva o insuficiente."><link rel="alternate" hreflang="en" href="microglia-synaptic-pruning.html"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta property="og:image" content="https://neurothesis.org/og-image.png"><meta property="og:title" content="Neurothesis"><meta property="og:description" content="Clear answers on neurological conditions. A nonprofit education project."><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: editorial nonprofit home. Left-aligned hero with a large lattice mark, numbered pathway, quiet footer. */
+:root{--ink:#232A6B;--teal:#2F9E9A;--teal-deep:#1F7A77;--mist:#F3F4F9;--line:#D8DBEA;--text:#2B2F4A;--muted:#5B6385;--bg:#FFFFFF;
+--display:"Source Serif 4",Georgia,serif;--body:"DM Sans",system-ui,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--body);font-size:18px;line-height:1.6}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header{border-bottom:1px solid var(--line);background:var(--bg);position:sticky;top:0;z-index:5}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand svg{width:44px;height:44px}
+.brand b{font-family:var(--body);font-weight:700;font-size:24px;letter-spacing:-.4px;color:var(--ink);line-height:1}
+.brand small{display:block;font-size:10.5px;letter-spacing:2.4px;color:var(--muted);font-weight:500;margin-top:4px}
+nav ul{list-style:none;display:flex;gap:26px;margin:0;padding:0;flex-wrap:wrap;align-items:center}
+nav a{text-decoration:none;font-weight:500;font-size:16px;color:var(--ink)}
+nav a:hover{color:var(--teal-deep)}
+.btn{display:inline-block;text-decoration:none;font-weight:700;font-size:16px;padding:14px 26px;border-radius:8px;border:2px solid var(--ink)}
+.btn.primary{background:var(--ink);color:#fff}.btn.primary:hover{background:#171d52}
+.btn.ghost{color:var(--ink);background:transparent}.btn.ghost:hover{background:var(--mist)}
+.nav .btn{padding:9px 18px;font-size:15px}
+.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center;padding:84px 0 76px}
+.eyebrow{font-size:13px;letter-spacing:2.6px;font-weight:700;color:var(--teal-deep);margin:0 0 18px}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(40px,5.4vw,64px);line-height:1.08;color:var(--ink);margin:0 0 24px;text-wrap:balance;letter-spacing:-.5px}
+.lead{font-size:21px;color:var(--text);max-width:34em;margin:0 0 34px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.hero svg{width:100%;max-width:380px;justify-self:center;height:auto}
+section{padding:72px 0}
+.mist{background:var(--mist)}
+h2{font-family:var(--display);font-weight:600;font-size:clamp(30px,3.6vw,40px);line-height:1.15;color:var(--ink);margin:0 0 14px;text-wrap:balance}
+.sub{color:var(--muted);max-width:40em;margin:0 0 44px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:3px solid var(--ink)}
+.step{padding:26px 24px 8px 0}
+.step+.step{padding-left:24px;border-left:1px solid var(--line)}
+.step .n{font-family:var(--display);font-size:15px;color:var(--teal-deep);font-weight:600;letter-spacing:1px}
+.step h3{font-family:var(--display);font-size:26px;margin:6px 0 10px;color:var(--ink)}
+.step p{margin:0;font-size:16.5px;color:var(--text)}
+.find{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:30px;display:flex;flex-direction:column;gap:12px}
+.card h3{font-family:var(--display);font-size:25px;margin:0;color:var(--ink)}
+.card p{margin:0;font-size:16.5px;flex:1}
+.card a.more{font-weight:700;color:var(--teal-deep);text-decoration:none;font-size:16px}
+.card a.more:hover{text-decoration:underline}
+.support{background:var(--ink);color:#fff}
+.support h2{color:#fff}.support p{color:#E1E4F5;max-width:38em;margin:0 0 30px}
+.support .btn.primary{background:#fff;color:var(--ink);border-color:#fff}
+.support .btn.primary:hover{background:var(--mist)}
+footer{padding:44px 0 56px;font-size:15px;color:var(--muted);border-top:1px solid var(--line)}
+footer .row{display:flex;gap:40px;flex-wrap:wrap;justify-content:space-between}
+footer p{margin:0 0 8px;max-width:42em}
+@media(max-width:900px){.hero{grid-template-columns:1fr;padding:52px 0}.hero svg{max-width:240px;justify-self:start}.steps{grid-template-columns:1fr 1fr}.step:nth-child(3){border-left:none;padding-left:0}.step:nth-child(n+3){border-top:1px solid var(--line);margin-top:18px;padding-top:26px}.find{grid-template-columns:1fr}}
+@media(max-width:560px){.steps{grid-template-columns:1fr}.step,.step+.step{padding-left:0;border-left:none}.step+.step{border-top:1px solid var(--line);margin-top:18px}.nav .btn{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<style>
+.article{max-width:760px;margin:0 auto;padding:56px 24px 40px}
+.article h1{font-size:clamp(34px,5vw,52px)}
+.meta{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 28px}
+.tag{font-size:13.5px;font-weight:700;letter-spacing:.3px;background:var(--mist);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:5px 12px}
+.tag.ok{background:#E6F4F3;border-color:#bfe3e1;color:var(--teal-deep)}
+.box{background:var(--mist);border-left:5px solid var(--teal);border-radius:8px;padding:22px 26px;margin:28px 0}
+.box h2{font-size:24px;margin:0 0 10px}
+.box ul{margin:0;padding-left:22px}.box li{margin:6px 0}
+.article h2{font-size:30px;margin:52px 0 12px}
+.article p{margin:0 0 16px}
+figure{margin:30px 0}figure svg{width:100%;height:auto;border:1px solid var(--line);border-radius:14px}
+figcaption{font-size:15px;color:var(--muted);margin-top:10px}
+table{width:100%;border-collapse:collapse;margin:20px 0;font-size:16.5px}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--mist);color:var(--ink);font-weight:700}
+dl{margin:16px 0}dt{font-weight:700;color:var(--ink);margin-top:14px}dd{margin:2px 0 0}
+.sources li{margin:8px 0;font-size:16px}
+.sources a{color:var(--teal-deep)}
+.back{display:inline-block;margin-bottom:18px;font-weight:700;color:var(--teal-deep);text-decoration:none}
+.video{margin:24px 0}
+.vidthumb{display:block}.vidthumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.playbtn{position:absolute;left:50%;top:60%;width:68px;height:68px;margin:-34px 0 0 -34px;border-radius:50%;background:rgba(34,42,107,.88);border:3px solid #fff}.playbtn:after{content:'';position:absolute;left:27px;top:19px;border-left:21px solid #fff;border-top:13px solid transparent;border-bottom:13px solid transparent}.vidframe{position:relative;width:100%;max-width:340px;aspect-ratio:9/16;border-radius:16px;overflow:hidden;border:1px solid #D9DCEB;background:#0E1230}.vidframe iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.vidrow{display:flex;gap:36px;align-items:center;flex-wrap:wrap;margin-top:22px}.vidtext{flex:1 1 280px;max-width:520px}.vidtext h3{margin:0 0 10px}.vidtext p{margin:0 0 14px}.vidlinks{display:flex;gap:18px;flex-wrap:wrap;align-items:center}.vidframe{isolation:isolate;-webkit-transform:translateZ(0);transform:translateZ(0);-webkit-backface-visibility:hidden;backface-visibility:hidden}.vidthumb img{display:block;-webkit-user-drag:none}</style>
+</head><body>
+<header><div class="wrap nav"><a class="brand" href="index.html" aria-label="Inicio de Neurothesis"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M72.12 53.00 L72.12 67.00 L60.00 74.00 L47.88 67.00 L47.88 53.00 L60.00 46.00 Z" fill="#2F9E9A" stroke="#2F9E9A" stroke-width="3.2" stroke-linejoin="round"/><path d="M103.12 53.00 L103.12 67.00 L91.00 74.00 L78.88 67.00 L78.88 53.00 L91.00 46.00 Z" fill="#232A6B" fill-opacity="1" stroke="#232A6B" stroke-opacity="1" stroke-width="3.2" stroke-linejoin="round"/><path d="M87.62 79.85 L87.62 93.85 L75.50 100.85 L63.38 93.85 L63.38 79.85 L75.50 72.85 Z" fill="#232A6B" fill-opacity="0.8" stroke="#232A6B" stroke-opacity="0.8" stroke-width="3.2" stroke-linejoin="round"/><path d="M56.62 79.85 L56.62 93.85 L44.50 100.85 L32.38 93.85 L32.38 79.85 L44.50 72.85 Z" fill="#232A6B" fill-opacity="0.62" stroke="#232A6B" stroke-opacity="0.62" stroke-width="3.2" stroke-linejoin="round"/><path d="M41.12 53.00 L41.12 67.00 L29.00 74.00 L16.88 67.00 L16.88 53.00 L29.00 46.00 Z" fill="#232A6B" fill-opacity="0.46" stroke="#232A6B" stroke-opacity="0.46" stroke-width="3.2" stroke-linejoin="round"/><path d="M56.62 26.15 L56.62 40.15 L44.50 47.15 L32.38 40.15 L32.38 26.15 L44.50 19.15 Z" fill="#232A6B" fill-opacity="0.32" stroke="#232A6B" stroke-opacity="0.32" stroke-width="3.2" stroke-linejoin="round"/><path d="M87.62 26.15 L87.62 40.15 L75.50 47.15 L63.38 40.15 L63.38 26.15 L75.50 19.15 Z" fill="#232A6B" fill-opacity="0.2" stroke="#232A6B" stroke-opacity="0.2" stroke-width="3.2" stroke-linejoin="round"/></svg><span><b>Neurothesis</b><small>SIGNAL TO SUPPORT</small></span></a>
+<nav aria-label="Principal"><ul><li><a href="index.html#library-list">Recursos</a></li><li><a href="index.html#videos">Videos</a></li><li><a href="index.html#research">Investigación</a></li><li><a href="index.html#about">Acerca de</a></li><li><a href="https://www.instagram.com/neurothesisorg/" rel="noopener">Instagram</a></li><li><a class="btn primary" href="index.html#support">Apoyar</a></li></ul></nav></div></header>
+<main class="article">
+<a class="back" href="index.html#library-list">&larr; Todos los recursos</a>
+<p style="margin:0 0 10px"><a href="microglia-synaptic-pruning.html" hreflang="en" lang="en">Read in English</a></p><p class="eyebrow">EXPLICACIÓN · COMPRENDER</p>
+<h1>La microglía: las células inmunitarias del cerebro y cómo ayudan a podar conexiones</h1>
+<div class="meta"><span class="tag ok">Nivel de evidencia: muy estudiada en ratones, con vínculos emergentes con enfermedades</span><span class="tag">Tiempo de lectura: 7 minutos</span><span class="tag">Revisado por última vez: diciembre de 2026</span></div>
+<p class="lead" style="font-size:20px">La microglía son las células inmunitarias que viven dentro del cerebro. Vigilan su entorno y, en ratones jóvenes, ayudan a eliminar conexiones débiles o que no se usan. Aquí se explica qué han descubierto los científicos y qué siguen investigando.</p>
+
+<div class="box"><h2>La versión corta</h2><ul>
+<li>La microglía es el conjunto de células inmunitarias residentes del cerebro. Una sola se llama célula microglial.</li>
+<li>Incluso en un cerebro sano, sus ramas se extienden y se retraen sin parar. En ratones, esas ramas tocan brevemente las sinapsis y luego se retiran.</li>
+<li>En ratones en desarrollo, la microglía ayuda a eliminar algunas sinapsis. Esto se llama poda sináptica y ayuda a dar forma al cableado del cerebro.</li>
+<li>Proteínas inmunitarias como C3 pueden marcar sinapsis, y la microglía detecta la marca con un receptor llamado CR3. Las sinapsis activas tienen más probabilidad de quedarse.</li>
+<li>En estudios con ratones, la poda excesiva se ha relacionado con la enfermedad de Alzheimer y la poda insuficiente con características relacionadas con el autismo. Los investigadores siguen estudiando cómo, y estos hallazgos no demuestran lo mismo en las personas.</li></ul></div>
+
+<h2>Qué es la microglía</h2>
+<p>La microglía son las células inmunitarias residentes del sistema nervioso central, es decir, el cerebro y la médula espinal. Como otras células inmunitarias, pueden engullir y eliminar desechos. Por eso se les suele llamar el equipo de limpieza del cerebro. Pero hacen más que limpiar después de una lesión. En el cerebro sano también ayudan a dar forma a cómo se conectan las células cerebrales.</p>
+<p>Una sinapsis es el pequeño espacio donde una neurona pasa una señal a otra. Una sola neurona puede tener miles, así que el número y la fuerza de las sinapsis importan mucho para el funcionamiento del cerebro.</p>
+
+<h2>Siempre en vigilancia</h2>
+<p>La microglía no está quieta. Sus ramas delgadas se extienden y se retraen constantemente mientras el cuerpo de la célula se queda en su lugar, como si la célula revisara su entorno. En un estudio que observó cerebros vivos de ratón bajo el microscopio, los investigadores vieron que estas ramas hacen contactos breves con las sinapsis, de unos cinco minutos, con una frecuencia aproximada de una vez por hora. Los investigadores concluyeron que la microglía vigila qué tan bien funcionan las sinapsis.</p>
+
+<h2>La poda: recortar el cableado de un cerebro joven</h2>
+<p>Un cerebro joven fabrica más sinapsis de las que conservará. Durante el desarrollo, algunas se eliminan y otras se conservan y se fortalecen. Los científicos llaman a esto poda sináptica, y funciona un poco como recortar un arbusto para que crezcan las ramas más fuertes.</p>
+<p>En 2011, un equipo informó que la microglía toma fragmentos de sinapsis en el hipocampo en desarrollo del ratón, y que los ratones que carecían de un receptor microglial llamado CX3CR1 mostraron señales de un retraso temporal en la poda. Desde entonces, muchos estudios en ratones han respaldado la idea de que la microglía ayuda a realizar este recorte.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-labelledby="m1t m1d"><title id="m1t">Figura 1: cómo una célula microglial ayuda a podar una sinapsis</title><desc id="m1d">Cuatro pasos. Una rama de la microglía revisa una sinapsis. Una sinapsis débil o inactiva puede marcarse con la proteína inmunitaria C3. El receptor CR3 de la microglía detecta la marca. La sinapsis marcada es engullida, mientras que las sinapsis activas tienden a permanecer.</desc><rect width="760" height="300" rx="14" fill="#EEF0FA"/><rect x="20" y="50" width="150" height="170" rx="12" fill="#fff" stroke="#D8DBEA"/><circle cx="42" cy="34" r="14" fill="#232A6B"/><text x="42" y="39" font-family="DM Sans, Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">1</text><rect x="210" y="50" width="150" height="170" rx="12" fill="#fff" stroke="#D8DBEA"/><circle cx="232" cy="34" r="14" fill="#232A6B"/><text x="232" y="39" font-family="DM Sans, Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">2</text><rect x="400" y="50" width="150" height="170" rx="12" fill="#fff" stroke="#D8DBEA"/><circle cx="422" cy="34" r="14" fill="#232A6B"/><text x="422" y="39" font-family="DM Sans, Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">3</text><rect x="590" y="50" width="150" height="170" rx="12" fill="#fff" stroke="#D8DBEA"/><circle cx="612" cy="34" r="14" fill="#232A6B"/><text x="612" y="39" font-family="DM Sans, Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">4</text><circle cx="56" cy="135" r="20" fill="#7FCB5C" stroke="#2E7D32" stroke-width="2"/><circle cx="56" cy="135" r="7" fill="#1F5B2A"/><path d="M74 127 L120 112 L124 100 M120 112 L130 118" stroke="#2E7D32" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M132 170 L162 170" stroke="#232A6B" stroke-width="6" stroke-linecap="round"/><circle cx="130" cy="170" r="9" fill="#E8447C"/><path d="M124 102 L128 160" stroke="#2E7D32" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M322 90 L352 90" stroke="#232A6B" stroke-width="6" stroke-linecap="round"/><circle cx="320" cy="90" r="9" fill="#E8447C"/><path d="M322 170 L352 170" stroke="#232A6B" stroke-width="6" stroke-linecap="round"/><circle cx="320" cy="170" r="9" fill="#F4B6CE"/><rect x="288" y="154" width="22" height="16" rx="3" fill="#F2C94C" stroke="#B58900"/><text x="299" y="166" font-family="DM Sans, Inter, Arial, sans-serif" font-size="10" font-weight="700" fill="#5A4300" text-anchor="middle">C3</text><circle cx="246" cy="135" r="20" fill="#7FCB5C" stroke="#2E7D32" stroke-width="2"/><circle cx="246" cy="135" r="7" fill="#1F5B2A"/><path d="M264 138 L280 150" stroke="#2E7D32" stroke-width="6" stroke-linecap="round"/><path d="M512 170 L542 170" stroke="#232A6B" stroke-width="6" stroke-linecap="round"/><circle cx="510" cy="170" r="9" fill="#F4B6CE"/><rect x="486" y="154" width="22" height="16" rx="3" fill="#F2C94C" stroke="#B58900"/><text x="497" y="166" font-family="DM Sans, Inter, Arial, sans-serif" font-size="10" font-weight="700" fill="#5A4300" text-anchor="middle">C3</text><path d="M454 138 L474 160" stroke="#2E7D32" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M472 150 L482 156 M470 162 L480 164" stroke="#2F9E9A" stroke-width="4" stroke-linecap="round"/><circle cx="436" cy="135" r="20" fill="#7FCB5C" stroke="#2E7D32" stroke-width="2"/><circle cx="436" cy="135" r="7" fill="#1F5B2A"/><text x="475" y="205" font-family="DM Sans, Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#1F7A77" text-anchor="middle">CR3 receptor</text><path d="M702 90 L732 90" stroke="#232A6B" stroke-width="6" stroke-linecap="round"/><circle cx="700" cy="90" r="9" fill="#E8447C"/><text x="665" y="76" font-family="DM Sans, Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#232A6B" text-anchor="middle">stays</text><ellipse cx="660" cy="165" rx="40" ry="26" fill="#7FCB5C" fill-opacity=".75" stroke="#2E7D32" stroke-width="2"/><circle cx="678" cy="167" r="8" fill="#F4B6CE"/><circle cx="634" cy="162" r="6" fill="#1F5B2A"/><path d="M702 190 L732 190" stroke="#232A6B" stroke-width="3" stroke-dasharray="4 4" stroke-linecap="round"/><text x="95" y="242" font-family="DM Sans, Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#232A6B" text-anchor="middle">Revisar</text><text x="95" y="260" font-family="DM Sans, Inter, Arial, sans-serif" font-size="13" font-weight="500" fill="#5B6385" text-anchor="middle">Una rama toca la sinapsis</text><text x="285" y="242" font-family="DM Sans, Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#232A6B" text-anchor="middle">Marcar</text><text x="285" y="260" font-family="DM Sans, Inter, Arial, sans-serif" font-size="13" font-weight="500" fill="#5B6385" text-anchor="middle">C3 marca una sinapsis débil</text><text x="475" y="242" font-family="DM Sans, Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#232A6B" text-anchor="middle">Detectar</text><text x="475" y="260" font-family="DM Sans, Inter, Arial, sans-serif" font-size="13" font-weight="500" fill="#5B6385" text-anchor="middle">CR3 encuentra la marca</text><text x="665" y="242" font-family="DM Sans, Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#232A6B" text-anchor="middle">Eliminar</text><text x="665" y="260" font-family="DM Sans, Inter, Arial, sans-serif" font-size="13" font-weight="500" fill="#5B6385" text-anchor="middle">Se engulle la sinapsis</text><path d="M172 135 L200 135" stroke="#2F9E9A" stroke-width="3"/><path d="M200 128 L210 135 L200 142 Z" fill="#2F9E9A"/><path d="M362 135 L390 135" stroke="#2F9E9A" stroke-width="3"/><path d="M390 128 L400 135 L390 142 Z" fill="#2F9E9A"/><path d="M552 135 L580 135" stroke="#2F9E9A" stroke-width="3"/><path d="M580 128 L590 135 L580 142 Z" fill="#2F9E9A"/><text x="24" y="290" font-family="DM Sans, Inter, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#5B6385" text-anchor="start">Esquema simplificado basado en estudios en ratones, sin escala. Los científicos aún investigan cómo se eligen las sinapsis.</text></svg><figcaption><b>Figura 1.</b> Una vista simplificada de cómo una célula microglial puede ayudar a podar una sinapsis en el cerebro en desarrollo del ratón.</figcaption></figure>
+
+<h2>¿Cómo se elige una sinapsis?</h2>
+<p>Esta sigue siendo una pregunta abierta. Un ejemplo muy estudiado es el sistema visual de ratones jóvenes. Allí, los investigadores encontraron que la microglía engulle las conexiones que vienen del ojo, y que esto depende de qué tan activas sean esas conexiones. Cuando redujeron con un medicamento la actividad de un ojo, se podaron más de sus conexiones. Esto apunta a una idea sencilla: las sinapsis más débiles y menos activas tienen más probabilidad de eliminarse, y las activas tienen más probabilidad de quedarse.</p>
+<p>El mismo estudio identificó parte del mecanismo. Proteínas inmunitarias del sistema del complemento, entre ellas C3, pueden marcar sinapsis. La microglía tiene un receptor para esa marca, el receptor del complemento 3 (CR3). Los ratones que carecían de C3 o de CR3 tuvieron un problema de poda en esa vía visual. Los investigadores siguen averiguando cómo se seleccionan las sinapsis, y el panorama completo es más complicado que estos pasos.</p>
+
+<h2>Mantener la poda en equilibrio</h2>
+<p>Si la poda llega demasiado lejos o se queda corta, el cableado puede terminar distinto. Por eso el cerebro necesita formas de decirle a la microglía cuándo empezar y cuándo parar. Un candidato es una señal llamada interleucina-34 (IL-34), que liberan las neuronas. En un estudio de 2025 en ratones, publicado como preimpresión, bloquear la IL-34 en ratones jóvenes redujo un marcador de microglía madura y aumentó cuánto engullía la microglía ciertas sinapsis en una región del cerebro, mientras que añadir IL-34 extra al inicio de la vida redujo esa engullida. Los autores concluyeron que la IL-34 ayuda a controlar tanto la maduración de la microglía como la engullida de sinapsis. Como este informe es una preimpresión, puede cambiar durante la revisión por pares.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 270" role="img" aria-labelledby="m2t m2d"><title id="m2t">Figura 2: equilibrio en la poda sináptica</title><desc id="m2d">Una barra con tres zonas. Poda excesiva a la izquierda, poda equilibrada en el centro y poda insuficiente a la derecha, con los hallazgos de estudios en ratones.</desc><rect width="760" height="270" rx="14" fill="#fff"/><text x="30" y="40" font-family="DM Sans, Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#232A6B" text-anchor="start">Por qué importa el equilibrio</text><rect x="30" y="64" width="230" height="58" rx="10" fill="#8A91BC"/><rect x="260" y="64" width="240" height="58" fill="#2F9E9A"/><rect x="500" y="64" width="230" height="58" rx="10" fill="#8A91BC"/><rect x="250" y="64" width="20" height="58" fill="#8A91BC"/><rect x="490" y="64" width="20" height="58" fill="#2F9E9A"/><text x="145" y="100" font-family="DM Sans, Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">Demasiada</text><text x="380" y="100" font-family="DM Sans, Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">Equilibrada</text><text x="615" y="100" font-family="DM Sans, Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">Muy poca</text><text x="145" y="152" font-family="DM Sans, Inter, Arial, sans-serif" font-size="14" font-weight="500" fill="#2B2F4A" text-anchor="middle">En modelos de alzhéimer en ratones,</text><text x="145" y="172" font-family="DM Sans, Inter, Arial, sans-serif" font-size="14" font-weight="500" fill="#2B2F4A" text-anchor="middle">la pérdida temprana de sinapsis</text><text x="145" y="192" font-family="DM Sans, Inter, Arial, sans-serif" font-size="14" font-weight="500" fill="#2B2F4A" text-anchor="middle">involucró complemento y microglía</text><text x="380" y="152" font-family="DM Sans, Inter, Arial, sans-serif" font-size="14" font-weight="500" fill="#2B2F4A" text-anchor="middle">Se van las conexiones débiles,</text><text x="380" y="172" font-family="DM Sans, Inter, Arial, sans-serif" font-size="14" font-weight="500" fill="#2B2F4A" text-anchor="middle">las activas se conservan y</text><text x="380" y="192" font-family="DM Sans, Inter, Arial, sans-serif" font-size="14" font-weight="500" fill="#2B2F4A" text-anchor="middle">se fortalecen</text><text x="615" y="152" font-family="DM Sans, Inter, Arial, sans-serif" font-size="14" font-weight="500" fill="#2B2F4A" text-anchor="middle">En ratones con déficit de microglía,</text><text x="615" y="172" font-family="DM Sans, Inter, Arial, sans-serif" font-size="14" font-weight="500" fill="#2B2F4A" text-anchor="middle">menor conectividad cerebral y</text><text x="615" y="192" font-family="DM Sans, Inter, Arial, sans-serif" font-size="14" font-weight="500" fill="#2B2F4A" text-anchor="middle">conductas relacionadas con el autismo</text><text x="30" y="252" font-family="DM Sans, Inter, Arial, sans-serif" font-size="12" font-weight="500" fill="#5B6385" text-anchor="start">Los hallazgos provienen de ratones. Muestran vínculos, no causas comprobadas en personas.</text></svg><figcaption><b>Figura 2.</b> Tanto la poda excesiva como la insuficiente se han relacionado con problemas en estudios con ratones. El cerebro funciona mejor cuando la poda está equilibrada.</figcaption></figure>
+
+<h2>Cuando la poda se desvía</h2>
+<table><thead><tr><th>Dirección</th><th>Qué encontraron los estudios en ratones</th><th>Qué no significa</th></tr></thead><tbody>
+<tr><td>Demasiada poda</td><td>En dos modelos de ratón de la enfermedad de Alzheimer, las sinapsis se perdieron temprano, antes de que se formaran las placas, y la pérdida involucró a la proteína del complemento C1q, a C3 y al receptor microglial CR3. Bloquearlos redujo la pérdida temprana de sinapsis.</td><td>No demuestra que la microglía cause la enfermedad de Alzheimer en las personas. Hay muchos otros factores.</td></tr>
+<tr><td>Muy poca poda</td><td>Los ratones con menos microglía al inicio de la vida, por carecer del gen CX3CR1, mostraron señales de menor poda, conexiones más débiles entre regiones del cerebro, menos interacción social y más conducta repetitiva. Son conductas que también se observan en el autismo.</td><td>No demuestra que el autismo sea causado por un problema de la microglía. El autismo es complejo, y una conducta en un ratón no equivale a un diagnóstico en una persona.</td></tr></tbody></table>
+<p>El estudio sobre el Alzheimer sugiere que una vía que el cerebro usa para podar sinapsis durante el desarrollo puede volver a activarse, en el momento equivocado, en la enfermedad. Esa idea aún se está probando y todavía no es un tratamiento.</p>
+
+<div class="box"><h2>Lo que los científicos siguen investigando</h2><ul>
+<li>Cómo decide el cerebro exactamente qué sinapsis conservar.</li>
+<li>Si los hallazgos en ratones se cumplen de la misma manera en el cerebro humano.</li>
+<li>Cómo trabajan juntas señales como la IL-34 y las proteínas del complemento en distintas regiones del cerebro.</li>
+<li>Si ajustar la microglía podría algún día ser una forma segura de tratar enfermedades.</li></ul></div>
+
+<h2>Palabras para conocer</h2>
+<dl>
+<dt>Microglía</dt><dd>Las células inmunitarias que viven en el cerebro y la médula espinal. Una sola es una célula microglial.</dd>
+<dt>Sinapsis</dt><dd>El pequeño espacio donde una neurona pasa una señal a la siguiente.</dd>
+<dt>Poda sináptica</dt><dd>La eliminación de algunas sinapsis durante el desarrollo, para que las restantes se fortalezcan.</dd>
+<dt>Engullir</dt><dd>Rodear y absorber. Las células inmunitarias engullen desechos, y la microglía puede engullir fragmentos de sinapsis.</dd>
+<dt>Complemento (C1q, C3)</dt><dd>Un grupo de proteínas inmunitarias. En el cerebro, algunas pueden marcar sinapsis para su eliminación.</dd>
+<dt>CR3</dt><dd>Un receptor de la microglía que detecta la marca de C3.</dd>
+<dt>IL-34</dt><dd>Una señal liberada por las neuronas que, en estudios con ratones, ayuda a madurar a la microglía y a controlar cuánto engulle.</dd></dl>
+
+<h2>Mire la versión de 2 minutos</h2>
+<p>Nuestro video de animación en plastilina sigue a una célula microglial mientras revisa sinapsis y ayuda a podarlas.</p>
+<a class="vidframe vidthumb" href="https://www.youtube.com/shorts/EfKBLOYaQK0" rel="noopener" aria-label="Ver ¿Qué hace la microglía? en YouTube"><img src="microglia-thumbnail.jpg" alt="¿Qué hace la microglía? Miniatura de animación en plastilina con una célula microglial verde con ramas verde oscuro" width="720" height="1280" loading="lazy"><span class="playbtn" aria-hidden="true"></span></a>
+<p class="video"><a class="btn primary" href="https://www.youtube.com/shorts/EfKBLOYaQK0" rel="noopener">Ver en YouTube</a> <a class="btn ghost" href="https://www.instagram.com/neurothesisorg/" rel="noopener">Seguir en Instagram</a></p>
+
+<h2>Fuentes</h2>
+<p>Esta página se escribió a partir de las fuentes publicadas que se indican abajo. Solo información educativa, no consejo médico. Los títulos de las fuentes están en inglés.</p>
+<ul class="sources">
+<li>Paolicelli RC, et al. Synaptic pruning by microglia is necessary for normal brain development. Science, 2011. <a href="https://pubmed.ncbi.nlm.nih.gov/21778362/" rel="noopener">PubMed 21778362</a></li>
+<li>Schafer DP, et al. Microglia sculpt postnatal neural circuits in an activity and complement-dependent manner. Neuron, 2012. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3528177" rel="noopener">PMC3528177</a></li>
+<li>Wake H, et al. Resting microglia directly monitor the functional state of synapses in vivo and determine the fate of ischemic terminals. Journal of Neuroscience, 2009. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6665392" rel="noopener">PMC6665392</a></li>
+<li>Hong S, et al. Complement and microglia mediate early synapse loss in Alzheimer mouse models. Science, 2016. <a href="https://pubmed.ncbi.nlm.nih.gov/27033548/" rel="noopener">PubMed 27033548</a></li>
+<li>Zhan Y, et al. Deficient neuron-microglia signaling results in impaired functional brain connectivity and social behavior. Nature Neuroscience, 2014. <a href="https://www.doi.org/10.1038/NN.3641" rel="noopener">doi.org</a></li>
+<li>Devlin BA, et al. Excitatory neuron-derived interleukin-34 controls cortical developmental microglia function. bioRxiv preprint, 2025 (not yet peer reviewed when this page was written). <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11100801" rel="noopener">PMC11100801</a></li>
+<li>Microglia and synaptic pruning (review). Neuroscience, 2018. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5866459" rel="noopener">PMC5866459</a></li>
+<li>NIH news release: how immune cells change the wiring of the developing mouse brain, 2012. <a href="https://www.nih.gov/node/18536" rel="noopener">nih.gov</a></li></ul>
+
+</main><footer id="about"><div class="wrap row"><div><p><b style="color:var(--ink)">Neurothesis</b></p>
+<p>Neurothesis ofrece solo información educativa. No es consejo médico. Hable con su médico sobre su propio cuidado.</p></div>
+<div><p><a href="https://www.youtube.com/@Neurothesisorg" rel="noopener">YouTube: @Neurothesisorg</a></p><p><a href="https://www.instagram.com/neurothesisorg/" rel="noopener">Instagram: @neurothesisorg</a></p></div></div></footer></body></html>
